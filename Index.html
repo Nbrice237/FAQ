@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <link href="Style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!--NavBar-->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="text-center"><a class="navbar-brand">FAQ</a></div>
+    </nav>
+    <!--Page Header-->
+    <div class="bg-light py-5">
+        <div class="container text-center">
+            <h1>Frequently Asked Questions</h1>
+            <p>Find answers to the most common questions below.</p>
+        </div>
+    </div>
+    <!--Building the Accordion-->
+    <div class="container my-5">
+        <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="heading1">
+                    <!--data-bs-toggle="collapse" — tells Bootstrap this button toggles a collapse-->
+                    <!--data-bs-target="#collapse1" — points to the answer div below-->
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapse1">What is Bootstrap?</button>
+                </h2>
+                <div class="accordion-collapse collapse show" id="collapse1" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Bootstrap is a free framework that helps you build modern and responsive websites quickly.
+                    </div>
+
+                </div>
+            </div>
+             <div class="accordion-item">
+                <h2 class="accordion-header" id="heading2">
+                    <!--data-bs-toggle="collapse" — tells Bootstrap this button toggles a collapse-->
+                    <!--data-bs-target="#collapse1" — points to the answer div below-->
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapse2">Is Bootstrap free to use?</button>
+                </h2>
+                <div class="accordion-collapse collapse" id="collapse2" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                       Yes, Bootstrap is completely free and open source.
+                    </div>
+                </div>
+            </div>
+             <div class="accordion-item">
+                <h2 class="accordion-header" id="heading3">
+                    <!--data-bs-toggle="collapse" — tells Bootstrap this button toggles a collapse-->
+                    <!--data-bs-target="#collapse1" — points to the answer div below-->
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapse3">Do I need JavaScript to use Bootstrap?</button>
+                </h2>
+                <div class="accordion-collapse collapse" id="collapse3" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        No. You can use Bootstrap's CSS without JavaScript. JavaScript is only needed for interactive features 
+                        like modals and dropdowns.
+                    </div>
+                </div>
+            </div>
+             <div class="accordion-item">
+                <h2 class="accordion-header" id="heading4">
+                    <!--data-bs-toggle="collapse" — tells Bootstrap this button toggles a collapse-->
+                    <!--data-bs-target="#collapse1" — points to the answer div below-->
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapse4">Is Bootstrap mobile friendly?</button>
+                </h2>
+                <div class="accordion-collapse collapse" id="collapse4" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes, Bootstrap is mobile friendly and automatically adjusts your website to fit different screen sizes.
+                    </div>
+                </div>
+            </div>
+             <div class="accordion-item">
+                <h2 class="accordion-header" id="heading5">
+                    <!--data-bs-toggle="collapse" — tells Bootstrap this button toggles a collapse-->
+                    <!--data-bs-target="#collapse1" — points to the answer div below-->
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapse5">Where can I learn more about Bootstrap?</button>
+                </h2>
+                <div class="accordion-collapse collapse" id="collapse5" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can learn more by visiting the official Bootstrap website: https://getbootstrap.com/
+                        or Cousera
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center py-3">
+        <p>© 2026 FAQ. All rights reserved.</p>
+    </footer>
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
